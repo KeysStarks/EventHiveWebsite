@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EventHive | Home</title>
+    <link rel="stylesheet" href="styles.css" class="styles" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <a href="index.html" class="logo">
+        <img src="images/EventHive.png" alt="EventHive logo" />
+      </a>
+
+      <button class="menu-toggle" aria-label="Toggle navigation">
+        <i class="fas fa-bars"></i>
+      </button>
+
+      <nav aria-label="Main Navigation">
+        <ul class="navigation">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="index.html#contact" class="btn">Book This Event</a>
+    </header>
+
+    <main>
+      <section class="banner">
+        <div class="content">
+          <h1 class="logo">Welcome to Event<span>Hive</span></h1>
+          <p>From weddings to conferences, the choice is yours.</p>
+          <a href="events.html" class="btn">View Events</a>
+        </div>
+
+        <div class="banner-media">
+          <img
+            src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExd2c2Nmozdng1bjl4bDl4Z3k3cmpndW80cnd0cmJraWpnZ28wM2FxNSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/VJ6c2vTGUk1bXwNp1j/giphy.webp"
+            alt="Live event atmosphere"
+            class="banner-gif"
+          />
+        </div>
+      </section>
+
+      <section class="home-info">
+        <div class="container">
+          <h2>Featured Experiences</h2>
+          <p>
+            EventHive is your destination for unforgettable gatherings, elegant
+            celebrations, and seamless event planning.
+          </p>
+
+          <ul class="feature-list">
+            <li>Wedding celebrations</li>
+            <li>Corporate conferences</li>
+            <li>Private parties</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="contact" class="contact-form">
+        <h2 class="titleText">Book an <span>Event</span></h2>
+
+        <form>
+          <label for="name">Name</label>
+          <input type="text" id="name" placeholder="Your Name" required />
+
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="Your Email" required />
+
+          <label for="message">Message</label>
+          <textarea id="message" placeholder="Your Message"></textarea>
+
+          <button type="submit">Submit</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 EventHive. All rights reserved.</p>
+      <div class="socials">
+        <a href="https://github.com/KeysStarks" target="_blank">
+          <i class="fab fa-github"></i>
+        </a>
+
+        <a href="https://www.instagram.com/superstarks_keys/" target="_blank">
+          <i class="fab fa-instagram"></i>
+        </a>
+
+        <a
+          href="https://www.linkedin.com/in/keishawn-starks-b35ab0212/"
+          target="_blank"
+        >
+          <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="about.html#team">Meet Our Team</a>
+      </div>
+    </footer>
+    <a href="#" class="back-to-top" aria-label="Back to top">↑</a>
+
+    <script>
+      const menuToggle = document.querySelector(".menu-toggle");
+      const nav = document.querySelector("nav");
+
+      menuToggle.addEventListener("click", () => {
+        nav.classList.toggle("active");
+      });
+    </script>
+  </body>
+</html>

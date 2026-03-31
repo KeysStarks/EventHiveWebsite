@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EventHive | Events</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <a href="index.html" class="logo">Event <span>Hive</span></a>
+
+        <button class="menu-toggle" aria-label="Toggle navigation">
+    <i class="fas fa-bars"></i>
+  </button>
+
+      <nav aria-label="Main Navigation">
+        <ul class="navigation">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="events.html" class="active">Events</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-title">
+        <div class="container">
+          <h1 class="titleText">Upcoming <span>Events</span></h1>
+          <p>Explore what's happening at EventHive.</p>
+        </div>
+      </section>
+
+      <section class="events-section">
+        <div class="container">
+          <article class="event-card">
+            <h2>Spring Wedding Showcase</h2>
+            <p>
+              Discover venue styling, décor inspiration, and premium services.
+            </p>
+          </article>
+
+          <article class="event-card">
+            <h2>Business Leadership Summit</h2>
+            <p>
+              A networking and conference experience for professionals and
+              teams.
+            </p>
+          </article>
+
+          <article class="event-card">
+            <h2>Private Celebration Night</h2>
+            <p>
+              An elegant setting for birthdays, anniversaries, and special
+              occasions.
+            </p>
+          </article>
+
+          <section class="gallery">
+            <h2 class="titleText">Past <span>Events</span></h2>
+              <div class="gallery-grid">
+                <img
+                  src="https://images.pexels.com/photos/12954016/pexels-photo-12954016.jpeg?_gl=1*1xhy3ax*_ga*MTg5NDM4MTAxNC4xNzc0NjQ0MzI2*_ga_8JE65Q40S6*czE3NzQ5NjcyMjIkbzEwJGcxJHQxNzc0OTY3MzQzJGo1OSRsMCRoMA.."
+                  alt="Wedding reception setup"
+                />
+                <img
+                  src="https://images.pexels.com/photos/17056962/pexels-photo-17056962.jpeg?_gl=1*17wiani*_ga*MTg5NDM4MTAxNC4xNzc0NjQ0MzI2*_ga_8JE65Q40S6*czE3NzQ5NjcyMjIkbzEwJGcxJHQxNzc0OTY3NTQ1JGo1OSRsMCRoMA.."
+                  alt="Corporate event stage"
+                />
+                <img
+                  src="https://images.pexels.com/photos/3249760/pexels-photo-3249760.jpeg?_gl=1*1ulyve2*_ga*MTg5NDM4MTAxNC4xNzc0NjQ0MzI2*_ga_8JE65Q40S6*czE3NzQ5NjcyMjIkbzEwJGcxJHQxNzc0OTY3NjUxJGo1OSRsMCRoMA.."
+                  alt="Celebration event highlights"
+                />
+                <img
+                  src="https://images.pexels.com/photos/30897180/pexels-photo-30897180.jpeg?_gl=1*a0iyi0*_ga*MTg5NDM4MTAxNC4xNzc0NjQ0MzI2*_ga_8JE65Q40S6*czE3NzQ5NjcyMjIkbzEwJGcxJHQxNzc0OTY3NzM2JGo1OSRsMCRoMA.."
+                  alt="Private party decor"
+                />
+              </div>
+            </div>
+          </section>
+
+          <h2>Event Schedule</h2>
+          <table>
+            <tr>
+              <th>Event</th>
+              <th>Date</th>
+              <th>Time</th>
+            </tr>
+            <tr>
+              <td>Spring Wedding Showcase</td>
+              <td>April 12, 2026</td>
+              <td>2:00 PM</td>
+            </tr>
+            <tr>
+              <td>Business Leadership Summit</td>
+              <td>May 3, 2026</td>
+              <td>10:00 AM</td>
+            </tr>
+            <tr>
+              <td>Private Celebration Night</td>
+              <td>June 8, 2026</td>
+              <td>7:00 PM</td>
+            </tr>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 EventHive. All rights reserved.</p>
+      <div class="socials">
+        <a href="https://github.com/KeysStarks" target="_blank">
+          <i class="fab fa-github"></i>
+        </a>
+
+        <a href="https://www.instagram.com/superstarks_keys/" target="_blank">
+          <i class="fab fa-instagram"></i>
+        </a>
+
+        <a
+          href="https://www.linkedin.com/in/keishawn-starks-b35ab0212/"
+          target="_blank"
+        >
+          <i class="fab fa-linkedin"></i
+        ></a>
+        <a href="index.html">Back Home</a>
+      </div>
+    </footer>
+    <a href="#" class="back-to-top" aria-label="Back to top">↑</a>
+
+        <script>
+      const menuToggle = document.querySelector(".menu-toggle");
+      const nav = document.querySelector("nav");
+
+      menuToggle.addEventListener("click", () => {
+        nav.classList.toggle("active");
+      });
+    </script>
+  </body>
+</html>
