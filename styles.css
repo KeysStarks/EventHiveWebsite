@@ -81,6 +81,12 @@ header {
   color: red;
 }
 
+.navigation a:focus,
+.btn:focus {
+  outline: 2px solid red;
+  outline-offset: 3px;
+}
+
 main {
   padding-top: 110px;
 }
@@ -241,6 +247,11 @@ header .btn {
   color: #333;
 }
 
+img {
+  max-width: 100%;
+  height: auto;
+}
+
 .imgbx {
   flex: 1;
 }
@@ -342,6 +353,10 @@ th {
 
 tr:nth-child(even) {
   background: #f9f9f9;
+}
+
+#contact {
+  scroll-padding-top: 120px;
 }
 
 .contact-form {
